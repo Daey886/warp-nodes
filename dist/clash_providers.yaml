@@ -1,5 +1,5 @@
 # WARP-Nodes Proxy Provider (Mihomo / Clash Meta)
-# Generated: 2026-12-25 22:13:53 UTC
+# Generated: 2026-12-26 03:29:08 UTC
 proxies:
   - name: "📊 剩余流量 | WARP+ 无限 (1.84 PB)"
     type: wireguard
